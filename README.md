@@ -26,26 +26,26 @@ Custom RDBMS + AI MCP Project
 Build once with CMake (see `docs/mds/instructions.md` for the full command reference):
 ```bash
 cmake -S code -B code/build
-cmake --build code/build --config Debug
+cmake --build code/build --config Release
 ```
 
 ```bash
 # REPL mode
-code/build/backend/cli/Debug/engine_cli.exe
+code/build/backend/cli/Release/engine_cli.exe
 
 # Server mode (custom protocol 7878 + MySQL protocol 3306, both listening)
-code/build/backend/server/Debug/engine_server.exe
+code/build/backend/server/Release/engine_server.exe
 
 # Change or disable MySQL wire protocol port only
-code/build/backend/server/Debug/engine_server.exe --mysql-port 13306
-code/build/backend/server/Debug/engine_server.exe --no-mysql
+code/build/backend/server/Release/engine_server.exe --mysql-port 13306
+code/build/backend/server/Release/engine_server.exe --no-mysql
 
 # Specify buffer pool size (default: 64 pages)
-code/build/backend/server/Debug/engine_server.exe --buffer-pool-size 256
-code/build/backend/cli/Debug/engine_cli.exe --buffer-pool-size 128
+code/build/backend/server/Release/engine_server.exe --buffer-pool-size 256
+code/build/backend/cli/Release/engine_cli.exe --buffer-pool-size 128
 
 # Custom client CLI (after starting the server)
-code/build/backend/client/Debug/engine_client.exe -u root -p root -h 127.0.0.1 -P 7878
+code/build/backend/client/Release/engine_client.exe -u root -p root -h 127.0.0.1 -P 7878
 
 # Connect directly with MySQL client (mysql CLI, DBeaver, JDBC, etc.)
 mysql -h 127.0.0.1 -P 3306 -u root --skip-auto-rehash
@@ -90,8 +90,8 @@ Check an install folder: `py -3 code/test/frontend/cdp/test_mcpb.py <folder>` (b
 
 ```bash
 # Run from the repo root
-code/build/backend/cli/Debug/engine_cli.exe < code/test/test_full.sql
-code/build/backend/cli/Debug/engine_cli.exe < code/test/test_full-ver2.sql
+code/build/backend/cli/Release/engine_cli.exe < code/test/test_full.sql
+code/build/backend/cli/Release/engine_cli.exe < code/test/test_full-ver2.sql
 ```
 
 ```sql
