@@ -2,10 +2,8 @@ name: macOS and Linux build
 
 # What this does: builds the engine on macOS (Apple Silicon and Intel) and Linux and runs the whole engine test suite there, builds the desktop app as a .dmg, and checks that what
 # the app carries (engine, Python, MCP server) works. The Windows installer is built on a Windows PC as before and is not touched here.
-# It runs when the mac-port branch is pushed, and by hand (Actions -> macOS and Linux build -> Run workflow). A .dmg is a build artifact of the run; it is put on the release by hand.
+# It runs only by hand (Actions -> macOS and Linux build -> Run workflow). A .dmg is a build artifact of the run; it is put on the release by hand.
 on:
-  push:
-    branches: [mac-port]
   workflow_dispatch:
 
 permissions:
