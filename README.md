@@ -1,6 +1,7 @@
 ﻿## RuSQL
 
 Custom RDBMS + AI MCP Project
+
 You can use it by downloading the file from GitHub Releases.
 
 <br/>
