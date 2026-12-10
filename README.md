@@ -2,11 +2,11 @@
 
 Custom RDBMS + AI MCP Project
 
+You can use it by downloading the file from GitHub Releases.
+
 <br/>
 
 <img src="assets/icon.png" width="200"/>
-
-You can use it by downloading the file from GitHub Releases.
 
 <br/>
 
