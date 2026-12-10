@@ -8,7 +8,7 @@
 
 [![Release](https://img.shields.io/github/v/release/rspstat/RuSQL?style=flat-square&color=0891b2)](https://github.com/rspstat/RuSQL/releases/latest)
 [![License](https://img.shields.io/github/license/rspstat/RuSQL?style=flat-square&color=2563eb)](LICENSE)
-![C++20](https://img.shields.io/badge/C%2B%2B-20-4f46e5?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-4f46e5?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-7c3aed?style=flat-square)
 
 [Download](#download) &nbsp;&middot;&nbsp;
@@ -192,13 +192,16 @@ flowchart TB
     Server["engine_server"] --> Parser
     REPL["engine_cli"] --> Parser
 
-    subgraph Core["engine_core (C++20)"]
+    subgraph Core["engine_core (C++)"]
         direction TB
         Parser["Lexer and parser"] --> Planner["Cost-based planner"]
         Planner --> Executor["Executor"]
         Executor --> Txn["Transactions<br>MVCC, locks, redo log"]
         Executor --> Storage["Storage<br>indexes, buffer pool, LZ4 files"]
     end
+
+    classDef default fill:transparent
+    style Core fill:transparent
 ```
 
 ```text
@@ -216,7 +219,7 @@ code/
 
 ## Build from Source
 
-**Requirements:** CMake 3.20+ and a C++20 compiler (Visual Studio 2022 on Windows, Xcode command line tools on macOS). The desktop app also needs Node.js and Rust.
+**Requirements:** CMake 3.20+ and a C++ compiler (Visual Studio 2022 on Windows, Xcode command line tools on macOS). The desktop app also needs Node.js and Rust.
 
 ```bash
 git clone https://github.com/rspstat/RuSQL.git
